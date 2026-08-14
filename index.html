@@ -47,19 +47,19 @@ h1{font-family:var(--fd);font-size:clamp(32px,5.2vw,58px);font-weight:800;line-h
 
 .grid{max-width:1100px;margin:0 auto;padding:40px 32px 100px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 @media(max-width:760px){.grid{grid-template-columns:1fr;padding:24px 20px 70px}}
-.card{background:var(--surf);border:1px solid var(--border);border-radius:18px;padding:32px;text-decoration:none;color:inherit;display:block;transition:border-color .3s,transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.card{background:var(--surf);border:1px solid var(--border);border-radius:18px;text-decoration:none;color:inherit;display:block;transition:border-color .3s,transform .3s,box-shadow .3s;position:relative;overflow:hidden}
 .card:hover{border-color:var(--bblue);transform:translateY(-4px);box-shadow:0 20px 56px rgba(0,168,240,.08)}
 .card.wide{grid-column:1/-1}
-.card-glow{position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;pointer-events:none;opacity:.5;filter:blur(10px)}
-.c-axon .card-glow{background:radial-gradient(circle,rgba(123,44,255,.35),transparent 70%)}
-.c-belmore .card-glow{background:radial-gradient(circle,rgba(180,150,90,.3),transparent 70%)}
-.c-everwell .card-glow{background:radial-gradient(circle,rgba(220,140,120,.28),transparent 70%)}
-.c-vaultform .card-glow{background:radial-gradient(circle,rgba(0,220,170,.28),transparent 70%)}
-.c-adaeze .card-glow{background:radial-gradient(circle,rgba(0,168,240,.28),transparent 70%)}
-.card-tag{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;position:relative}
-.card h3{font-family:var(--fd);font-size:26px;font-weight:800;margin-bottom:10px;position:relative}
-.card p{font-family:var(--fb);font-size:14px;color:var(--gray);line-height:1.75;max-width:480px;position:relative}
-.card-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--cyan);position:relative}
+.card-cover{position:relative;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--border);background:#0d0f16}
+.card.wide .card-cover{aspect-ratio:21/9}
+.card-cover img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .5s ease}
+.card:hover .card-cover img{transform:scale(1.035)}
+.card-cover::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,8,15,.55) 100%);pointer-events:none}
+.card-body{padding:26px 28px 28px;position:relative}
+.card-tag{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;position:relative}
+.card h3{font-family:var(--fd);font-size:24px;font-weight:800;margin-bottom:9px;position:relative}
+.card p{font-family:var(--fb);font-size:14px;color:var(--gray);line-height:1.7;max-width:480px;position:relative}
+.card-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--cyan);position:relative}
 
 .note{max-width:1100px;margin:0 auto;padding:0 32px 60px}
 .note p{font-family:var(--fb);font-size:12px;color:var(--gmid);text-align:center}
@@ -93,39 +93,49 @@ footer{border-top:1px solid var(--border);padding:44px 52px 28px}
 
 <div class="grid">
   <a class="card wide c-axon" href="https://henacis-projects.netlify.app/axon" target="_blank" rel="noopener">
-    <div class="card-glow"></div>
-    <div class="card-tag">AI SaaS Startup</div>
-    <h3>Axon</h3>
-    <p>Dark, kinetic, glassmorphic — an AI product that looks like it thinks faster than you.</p>
-    <span class="card-link">View concept →</span>
+    <div class="card-cover"><img src="assets/projects/axon-cover.png" alt="Axon concept — AI SaaS startup landing page" loading="lazy"></div>
+    <div class="card-body">
+      <div class="card-tag">AI SaaS Startup</div>
+      <h3>Axon</h3>
+      <p>Dark, kinetic, glassmorphic — an AI product that looks like it thinks faster than you.</p>
+      <span class="card-link">View concept →</span>
+    </div>
   </a>
   <a class="card c-belmore" href="https://henacis-projects.netlify.app/belmore" target="_blank" rel="noopener">
-    <div class="card-glow"></div>
-    <div class="card-tag">Luxury Real Estate</div>
-    <h3>Belmore</h3>
-    <p>Editorial calm, brass and forest green — real estate for people who don't need to be sold to.</p>
-    <span class="card-link">View concept →</span>
+    <div class="card-cover"><img src="assets/projects/belmore-cover.png" alt="Belmore concept — luxury real estate landing page" loading="lazy"></div>
+    <div class="card-body">
+      <div class="card-tag">Luxury Real Estate</div>
+      <h3>Belmore</h3>
+      <p>Editorial calm, brass and forest green — real estate for people who don't need to be sold to.</p>
+      <span class="card-link">View concept →</span>
+    </div>
   </a>
   <a class="card c-everwell" href="https://henacis-projects.netlify.app/everwell" target="_blank" rel="noopener">
-    <div class="card-glow"></div>
-    <div class="card-tag">Healthcare</div>
-    <h3>Everwell</h3>
-    <p>Warm, human, unhurried — a hospital brand that feels like relief, not anxiety.</p>
-    <span class="card-link">View concept →</span>
+    <div class="card-cover"><img src="assets/projects/everwell-cover.png" alt="Everwell concept — healthcare landing page" loading="lazy"></div>
+    <div class="card-body">
+      <div class="card-tag">Healthcare</div>
+      <h3>Everwell</h3>
+      <p>Warm, human, unhurried — a hospital brand that feels like relief, not anxiety.</p>
+      <span class="card-link">View concept →</span>
+    </div>
   </a>
   <a class="card c-vaultform" href="https://henacis-projects.netlify.app/vaultform" target="_blank" rel="noopener">
-    <div class="card-glow"></div>
-    <div class="card-tag">Fintech / Payments Infra</div>
-    <h3>Vaultform</h3>
-    <p>Near-black, mint and mono — infrastructure for people who read the API docs first.</p>
-    <span class="card-link">View concept →</span>
+    <div class="card-cover"><img src="assets/projects/vaultform-cover.png" alt="Vaultform concept — fintech payments infrastructure landing page" loading="lazy"></div>
+    <div class="card-body">
+      <div class="card-tag">Fintech / Payments Infra</div>
+      <h3>Vaultform</h3>
+      <p>Near-black, mint and mono — infrastructure for people who read the API docs first.</p>
+      <span class="card-link">View concept →</span>
+    </div>
   </a>
   <a class="card c-adaeze" href="https://henacis-projects.netlify.app/adaeze" target="_blank" rel="noopener">
-    <div class="card-glow"></div>
-    <div class="card-tag">Personal Brand / Consultant</div>
-    <h3>Adaeze Okonkwo</h3>
-    <p>Confident, asymmetric, editorial — a strategist's site that reads like a well-argued essay.</p>
-    <span class="card-link">View concept →</span>
+    <div class="card-cover"><img src="assets/projects/adaeze-cover.png" alt="Adaeze Okonkwo concept — personal brand consultant landing page" loading="lazy"></div>
+    <div class="card-body">
+      <div class="card-tag">Personal Brand / Consultant</div>
+      <h3>Adaeze Okonkwo</h3>
+      <p>Confident, asymmetric, editorial — a strategist's site that reads like a well-argued essay.</p>
+      <span class="card-link">View concept →</span>
+    </div>
   </a>
 </div>
 
