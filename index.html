@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Henacis Projects — Landing Page Concepts</title>
+<meta name="description" content="Five premium landing page concepts by Henacis, each with its own original identity — AI SaaS, luxury real estate, healthcare, fintech, and personal brand.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="Henacis Projects — Landing Page Concepts">
+<meta property="og:description" content="Five landing pages. Five industries. Zero shared DNA.">
+<meta property="og:image" content="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#06080F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#06080F;--white:#FFFFFF;--gray:#8A94A8;--gmid:#4A5568;--glight:#B4BDD0;
+  --navy:#0B1F4B;--blue:#0055BB;--cyan:#00A8F0;--cyan2:#00D4FF;
+  --cdim:rgba(0,168,240,0.09);--cglow:rgba(0,168,240,0.22);
+  --border:rgba(255,255,255,0.07);--bblue:rgba(0,168,240,0.18);
+  --surf:rgba(255,255,255,0.035);--surfh:rgba(0,168,240,0.055);
+  --fd:'Plus Jakarta Sans',sans-serif;--fb:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--fb);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--cyan);color:var(--black)}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--black)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--blue),var(--cyan));border-radius:2px}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 52px;display:flex;align-items:center;justify-content:space-between;background:rgba(6,8,15,0.88);backdrop-filter:blur(24px);border-bottom:1px solid var(--border)}
+.nav-brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--fd);font-size:15px;font-weight:800;color:var(--white);letter-spacing:.02em}
+.nav-brand span{background:linear-gradient(135deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+.nav-links a{color:var(--gray);text-decoration:none;font-family:var(--fb);font-size:13px;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+@media(max-width:820px){.nav-links{display:none}}
+
+.hero{max-width:1100px;margin:0 auto;padding:170px 32px 60px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.16em;text-transform:uppercase;margin-bottom:24px}
+.eyebrow-line{width:28px;height:1px;background:var(--cyan)}
+h1{font-family:var(--fd);font-size:clamp(32px,5.2vw,58px);font-weight:800;line-height:1.06;letter-spacing:-.03em;margin-bottom:22px}
+.hero p{font-family:var(--fb);font-size:clamp(14px,1.6vw,17px);color:var(--gray);max-width:620px;margin:0 auto;line-height:1.8}
+
+.grid{max-width:1100px;margin:0 auto;padding:40px 32px 100px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr;padding:24px 20px 70px}}
+.card{background:var(--surf);border:1px solid var(--border);border-radius:18px;padding:32px;text-decoration:none;color:inherit;display:block;transition:border-color .3s,transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.card:hover{border-color:var(--bblue);transform:translateY(-4px);box-shadow:0 20px 56px rgba(0,168,240,.08)}
+.card.wide{grid-column:1/-1}
+.card-glow{position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;pointer-events:none;opacity:.5;filter:blur(10px)}
+.c-axon .card-glow{background:radial-gradient(circle,rgba(123,44,255,.35),transparent 70%)}
+.c-belmore .card-glow{background:radial-gradient(circle,rgba(180,150,90,.3),transparent 70%)}
+.c-everwell .card-glow{background:radial-gradient(circle,rgba(220,140,120,.28),transparent 70%)}
+.c-vaultform .card-glow{background:radial-gradient(circle,rgba(0,220,170,.28),transparent 70%)}
+.c-adaeze .card-glow{background:radial-gradient(circle,rgba(0,168,240,.28),transparent 70%)}
+.card-tag{font-family:var(--fb);font-size:11px;font-weight:700;color:var(--cyan);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px;position:relative}
+.card h3{font-family:var(--fd);font-size:26px;font-weight:800;margin-bottom:10px;position:relative}
+.card p{font-family:var(--fb);font-size:14px;color:var(--gray);line-height:1.75;max-width:480px;position:relative}
+.card-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-family:var(--fb);font-size:12px;font-weight:600;color:var(--cyan);position:relative}
+
+.note{max-width:1100px;margin:0 auto;padding:0 32px 60px}
+.note p{font-family:var(--fb);font-size:12px;color:var(--gmid);text-align:center}
+
+footer{border-top:1px solid var(--border);padding:44px 52px 28px}
+.fi{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding-bottom:24px}
+.fn{font-family:var(--fd);font-size:15px;font-weight:800;color:var(--white)}
+.fn span{background:linear-gradient(135deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.flinks{display:flex;flex-wrap:wrap;gap:22px}
+.flinks a{color:var(--gray);text-decoration:none;font-family:var(--fb);font-size:13px;transition:color .2s}
+.flinks a:hover{color:var(--white)}
+.fbot{max-width:1100px;margin:0 auto;border-top:1px solid var(--border);padding-top:18px;font-family:var(--fb);font-size:12px;color:var(--gmid)}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#top" class="nav-brand">Henacis <span>Projects</span></a>
+  <ul class="nav-links">
+    <li><a href="https://henacis.netlify.app" target="_blank" rel="noopener">Henacis</a></li>
+    <li><a href="https://emerie-jane.netlify.app" target="_blank" rel="noopener">Founder</a></li>
+    <li><a href="https://henacis-academy-blueprint.netlify.app" target="_blank" rel="noopener">Academy</a></li>
+  </ul>
+</nav>
+
+<div id="top" class="hero">
+  <div class="eyebrow"><div class="eyebrow-line"></div>Henacis · Design Concepts</div>
+  <h1>Five landing pages.<br>Five industries.<br>Zero shared DNA.</h1>
+  <p>Each concept below is a fully built, independently designed landing page — its own palette, typography, motion language and layout logic.</p>
+</div>
+
+<div class="grid">
+  <a class="card wide c-axon" href="https://henacis-projects.netlify.app/axon" target="_blank" rel="noopener">
+    <div class="card-glow"></div>
+    <div class="card-tag">AI SaaS Startup</div>
+    <h3>Axon</h3>
+    <p>Dark, kinetic, glassmorphic — an AI product that looks like it thinks faster than you.</p>
+    <span class="card-link">View concept →</span>
+  </a>
+  <a class="card c-belmore" href="https://henacis-projects.netlify.app/belmore" target="_blank" rel="noopener">
+    <div class="card-glow"></div>
+    <div class="card-tag">Luxury Real Estate</div>
+    <h3>Belmore</h3>
+    <p>Editorial calm, brass and forest green — real estate for people who don't need to be sold to.</p>
+    <span class="card-link">View concept →</span>
+  </a>
+  <a class="card c-everwell" href="https://henacis-projects.netlify.app/everwell" target="_blank" rel="noopener">
+    <div class="card-glow"></div>
+    <div class="card-tag">Healthcare</div>
+    <h3>Everwell</h3>
+    <p>Warm, human, unhurried — a hospital brand that feels like relief, not anxiety.</p>
+    <span class="card-link">View concept →</span>
+  </a>
+  <a class="card c-vaultform" href="https://henacis-projects.netlify.app/vaultform" target="_blank" rel="noopener">
+    <div class="card-glow"></div>
+    <div class="card-tag">Fintech / Payments Infra</div>
+    <h3>Vaultform</h3>
+    <p>Near-black, mint and mono — infrastructure for people who read the API docs first.</p>
+    <span class="card-link">View concept →</span>
+  </a>
+  <a class="card c-adaeze" href="https://henacis-projects.netlify.app/adaeze" target="_blank" rel="noopener">
+    <div class="card-glow"></div>
+    <div class="card-tag">Personal Brand / Consultant</div>
+    <h3>Adaeze Okonkwo</h3>
+    <p>Confident, asymmetric, editorial — a strategist's site that reads like a well-argued essay.</p>
+    <span class="card-link">View concept →</span>
+  </a>
+</div>
+
+<div class="note"><p>Design concepts and demonstrations built by Henacis — not live client products.</p></div>
+
+<footer>
+  <div class="fi">
+    <div>
+      <div class="fn">Henacis <span>Projects</span></div>
+    </div>
+    <div class="flinks">
+      <a href="https://henacis.netlify.app" target="_blank" rel="noopener">Henacis</a>
+      <a href="https://emerie-jane.netlify.app" target="_blank" rel="noopener">Founder</a>
+      <a href="https://henacis-academy-blueprint.netlify.app" target="_blank" rel="noopener">Academy</a>
+      <a href="mailto:henaciscom@gmail.com">Contact</a>
+    </div>
+  </div>
+  <div class="fbot">© 2025 Henacis. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
